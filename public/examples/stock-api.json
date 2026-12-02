@@ -1,0 +1,14 @@
+{
+  "openapi": "3.0.3",
+  "info": { "title": "Illustrative Stock API", "version": "1.0.0" },
+  "servers": [{ "url": "https://warehouse.example.invalid" }],
+  "paths": {
+    "/stock": {
+      "get": {
+        "operationId": "listStock",
+        "summary": "List fictional stock items",
+        "responses": { "200": { "description": "Stock list" } }
+      }
+    }
+  }
+}

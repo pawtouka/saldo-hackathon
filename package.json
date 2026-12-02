@@ -1,0 +1,15 @@
+{
+  "name": "saldo-business-agent",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node scripts/start.mjs",
+    "test": "node --test",
+    "start:web": "node server.mjs",
+    "start:agent": "node agent-service.mjs"
+  }
+}
